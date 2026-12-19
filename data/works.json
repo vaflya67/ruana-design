@@ -1,9 +1,66 @@
 [
-  {"id": "258300151", "title": "BRASA", "url": "https://www.behance.net/gallery/258300151/BRASA-Design-identity", "date": "2026-11-10", "image": "", "cat_uk": "Айдентика для іспанського ресторану", "cat_en": "Brand identity for a Spanish restaurant"},
-  {"id": "251526277", "title": "Figure It Out", "url": "https://www.behance.net/gallery/251526277/FIGURE-IT-OUT-Design-identity", "date": "2026-06-22", "image": "images/works/251526277.webp", "cat_uk": "Айдентика для бренду напоїв", "cat_en": "Brand identity for a beverage brand"},
-  {"id": "249243737", "title": "Velour", "url": "https://www.behance.net/gallery/249243737/Velour-brand-identity", "date": "2026-05-12", "image": "images/works/249243737.webp", "cat_uk": "Айдентика для коктейльного бару", "cat_en": "Brand identity for a cocktail bar"},
-  {"id": "247973319", "title": "Муркотун", "title_en": "Murkotun", "url": "https://www.behance.net/gallery/247973319/murkotun-brand-identity", "date": "2026-04-21", "image": "images/works/247973319.gif", "cat_uk": "Айдентика корму для котів", "cat_en": "Brand identity for a cat food brand"},
-  {"id": "248538227", "title": "Kurlyk", "url": "https://www.behance.net/gallery/248538227/Kurlyk-brand-identity", "date": "2026-04-30", "image": "images/works/248538227.webp", "cat_uk": "Айдентика для кафе", "cat_en": "Brand identity for a café"},
-  {"id": "243398157", "title": "Echo of Time", "url": "https://www.behance.net/gallery/243398157/Echose-of-time-Design-identity", "date": "2026-02-02", "image": "images/works/243398157.webp", "cat_uk": "Айдентика для готелю", "cat_en": "Brand identity for a hotel"},
-  {"id": "242943143", "title": "Tangerin", "url": "https://www.behance.net/gallery/242943143/Tangerin-identyti-for-the-cafe", "date": "2026-01-27", "image": "images/works/242943143.webp", "cat_uk": "Айдентика для кафе фастфуду", "cat_en": "Brand identity for a fast food café"}
+  {
+    "id": "258300151",
+    "title": "BRASA",
+    "url": "https://www.behance.net/gallery/258300151/BRASA-Design-identity",
+    "date": "2026-11-10",
+    "image": "images/works/258300151.webp",
+    "cat_uk": "Айдентика для іспанського ресторану",
+    "cat_en": "Brand identity for a Spanish restaurant"
+  },
+  {
+    "id": "251526277",
+    "title": "Figure It Out",
+    "url": "https://www.behance.net/gallery/251526277/FIGURE-IT-OUT-Design-identity",
+    "date": "2026-06-22",
+    "image": "images/works/251526277.webp",
+    "cat_uk": "Айдентика для бренду напоїв",
+    "cat_en": "Brand identity for a beverage brand"
+  },
+  {
+    "id": "249243737",
+    "title": "Velour",
+    "url": "https://www.behance.net/gallery/249243737/Velour-brand-identity",
+    "date": "2026-05-12",
+    "image": "images/works/249243737.webp",
+    "cat_uk": "Айдентика для коктейльного бару",
+    "cat_en": "Brand identity for a cocktail bar"
+  },
+  {
+    "id": "248538227",
+    "title": "Kurlyk",
+    "url": "https://www.behance.net/gallery/248538227/Kurlyk-brand-identity",
+    "date": "2026-04-30",
+    "image": "images/works/248538227.webp",
+    "cat_uk": "Айдентика для кафе",
+    "cat_en": "Brand identity for a café"
+  },
+  {
+    "id": "247973319",
+    "title": "Муркотун",
+    "title_en": "Murkotun",
+    "url": "https://www.behance.net/gallery/247973319/murkotun-brand-identity",
+    "date": "2026-04-21",
+    "image": "images/works/247973319.gif",
+    "cat_uk": "Айдентика корму для котів",
+    "cat_en": "Brand identity for a cat food brand"
+  },
+  {
+    "id": "243398157",
+    "title": "Echo of Time",
+    "url": "https://www.behance.net/gallery/243398157/Echose-of-time-Design-identity",
+    "date": "2026-02-02",
+    "image": "images/works/243398157.webp",
+    "cat_uk": "Айдентика для готелю",
+    "cat_en": "Brand identity for a hotel"
+  },
+  {
+    "id": "242943143",
+    "title": "Tangerin",
+    "url": "https://www.behance.net/gallery/242943143/Tangerin-identyti-for-the-cafe",
+    "date": "2026-01-27",
+    "image": "images/works/242943143.webp",
+    "cat_uk": "Айдентика для кафе фастфуду",
+    "cat_en": "Brand identity for a fast food café"
+  }
 ]
