@@ -1005,3 +1005,46 @@ a.lang__item:hover { color: var(--heading); }
     font-size: 0.88rem;
   }
 }
+
+/* floating quick-contact buttons */
+.float-cta {
+  position: fixed;
+  right: 18px;
+  bottom: calc(18px + env(safe-area-inset-bottom, 0px));
+  z-index: 150;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  opacity: 0;
+  transform: translateY(16px);
+  pointer-events: none;
+  transition: opacity 0.3s, transform 0.3s;
+}
+.float-cta.is-visible {
+  opacity: 1;
+  transform: none;
+  pointer-events: auto;
+}
+.float-cta__btn {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: var(--white);
+  box-shadow: 0 8px 22px rgba(158, 31, 99, 0.28);
+  transition: transform 0.2s, background 0.2s;
+}
+.float-cta__btn svg { width: 24px; height: 24px; }
+.float-cta__btn--tg { background: var(--heading); }
+.float-cta__btn--tg svg { transform: translateX(-1px); }
+.float-cta__btn--ig { background: var(--barbie); }
+.float-cta__btn:hover { transform: scale(1.08); }
+.float-cta__btn:focus-visible { outline: 3px solid var(--heading); outline-offset: 3px; }
+@media (max-width: 720px) {
+  .float-cta { right: 14px; gap: 10px; }
+  .float-cta__btn { width: 50px; height: 50px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .float-cta, .float-cta__btn { transition: none; }
+}

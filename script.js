@@ -208,3 +208,24 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
     }
   });
 });
+
+/* FLOATING CONTACT BUTTONS: appear after the first screen, hide over the contact section and open menu */
+const floatCta = document.getElementById('floatCta');
+if (floatCta) {
+  const contactSection = document.getElementById('contact');
+  let contactInView = false;
+  const updateFloat = () => {
+    const past = window.scrollY > window.innerHeight * 0.6;
+    const menuOpen = mobileMenu.classList.contains('open');
+    floatCta.classList.toggle('is-visible', past && !contactInView && !menuOpen);
+  };
+  if (contactSection) {
+    new IntersectionObserver((entries) => {
+      contactInView = entries[0].isIntersecting;
+      updateFloat();
+    }, { threshold: 0.15 }).observe(contactSection);
+  }
+  window.addEventListener('scroll', updateFloat, { passive: true });
+  burger.addEventListener('click', () => setTimeout(updateFloat, 0));
+  updateFloat();
+}
