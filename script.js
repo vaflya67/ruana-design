@@ -1,3 +1,28 @@
+/* I18N */
+const LANG = document.documentElement.lang === 'en' ? 'en' : 'uk';
+const T = {
+  uk: {
+    fill: 'Будь ласка, заповніть усі поля.',
+    sending: 'Надсилаю...',
+    send: 'Надіслати заявку',
+    local: 'Форма працює лише на опублікованому сайті. Поки що напишіть на 06614051a@gmail.com',
+    subject: 'Нова заявка — сайт Анни Русіної',
+    activate: '✓ Майже готово! Анні надіслали лист для активації форми — потрібно натиснути посилання в Gmail.',
+    ok: '✓ Дякуємо! Анна зв\'яжеться з вами протягом дня',
+    fail: 'Не вдалося надіслати. Напишіть напряму на 06614051a@gmail.com',
+  },
+  en: {
+    fill: 'Please fill in all fields.',
+    sending: 'Sending...',
+    send: 'Send request',
+    local: 'The form only works on the published site. For now, email 06614051a@gmail.com',
+    subject: 'New request (EN) — Anna Rusina website',
+    activate: '✓ Almost done! The form needs to be activated via the email link.',
+    ok: '✓ Thank you! Anna will get back to you within a day',
+    fail: 'Could not send. Please email 06614051a@gmail.com directly',
+  },
+}[LANG];
+
 /* NAV */
 const nav = document.getElementById('nav');
 window.addEventListener('scroll', () => {
@@ -107,19 +132,19 @@ contactForm.addEventListener('submit', async (e) => {
   });
 
   if (!filled) {
-    formNote.textContent = 'Будь ласка, заповніть усі поля.';
+    formNote.textContent = T.fill;
     formNote.className = 'form-note form-note--error';
     return;
   }
 
   sendBtn.disabled = true;
-  sendBtn.textContent = 'Надсилаю...';
+  sendBtn.textContent = T.sending;
   formNote.textContent = '';
   formNote.className = 'form-note';
 
   if (window.location.protocol === 'file:') {
-    formNote.textContent = 'Форма працює лише на опублікованому сайті (Netlify). Поки що напишіть на 06614051a@gmail.com';
-    sendBtn.textContent = 'Надіслати заявку';
+    formNote.textContent = T.local;
+    sendBtn.textContent = T.send;
     sendBtn.disabled = false;
     return;
   }
@@ -135,7 +160,8 @@ contactForm.addEventListener('submit', async (e) => {
         name,
         contact,
         message,
-        _subject: 'Нова заявка — сайт Анни Русіної',
+        _subject: T.subject,
+        lang: LANG,
         _template: 'table',
         _captcha: 'false',
       }),
@@ -147,7 +173,7 @@ contactForm.addEventListener('submit', async (e) => {
     const isSuccess = data.success === true || data.success === 'true' || response.ok && isActivation;
 
     if (isActivation) {
-      formNote.textContent = '✓ Майже готово! Анні надіслали лист для активації форми — потрібно натиснути посилання в Gmail.';
+      formNote.textContent = T.activate;
       contactForm.reset();
       return;
     }
@@ -156,13 +182,13 @@ contactForm.addEventListener('submit', async (e) => {
       throw new Error(data.message || 'send failed');
     }
 
-    formNote.textContent = '✓ Дякуємо! Анна зв\'яжеться з вами протягом дня';
+    formNote.textContent = T.ok;
     contactForm.reset();
   } catch (err) {
-    formNote.textContent = 'Не вдалося надіслати. Напишіть напряму на 06614051a@gmail.com';
+    formNote.textContent = T.fail;
     formNote.className = 'form-note form-note--error';
   } finally {
-    sendBtn.textContent = 'Надіслати заявку';
+    sendBtn.textContent = T.send;
     sendBtn.disabled = false;
   }
 });
@@ -171,7 +197,9 @@ contactForm.addEventListener('submit', async (e) => {
 document.querySelectorAll('a[href^="#"]').forEach(a => {
   a.addEventListener('click', e => {
     if (a.dataset.service) return;
-    const target = document.querySelector(a.getAttribute('href'));
+    const href = a.getAttribute('href');
+    if (href.length < 2) return;
+    const target = document.querySelector(href);
     if (target) {
       e.preventDefault();
       const top = target.getBoundingClientRect().top + window.scrollY - 68;
